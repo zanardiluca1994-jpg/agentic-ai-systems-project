@@ -1,0 +1,31 @@
+STEPS
+search_law: {'query': 'modifica dispositivo di sicurezza macchina'}
+search_law: {'query': 'obblighi dei lavoratori uso attrezzature'}
+search_law: {'query': 'obblighi del datore di lavoro attrezzature di lavoro'}
+search_law: {'query': 'comando bimanuale macchina pericolosa'}
+calculate_risk: {'probability': 3, 'damage': 4}
+check_citations: draft answer
+TYPE: CHECKLIST
+
+ANSWER
+TYPE: CHECKLIST
+
+**Hazard**
+The press starts with one hand because one of its two start buttons was modified to work faster. The two-hand start is meant to keep both hands away from the press while it moves. With the modified button, one hand can start the press while the other hand may be in the dangerous zone. This is a clear danger.
+
+**Risk score**
+Probability 3, damage 4. Calculated score: 12, level high.
+
+**Actions with citations**
+1. **Stop using the press in this modified state now.** Inform the safety professional (RSPP) and the employer. Basis: Article 71, paragraph 6 requires the employer to take the necessary measures so that the workstation and the operator's position during use meet safety requirements.
+2. **Ask the safety professional and the manufacturer to check the change.** Confirm whether it keeps the usage methods and performance set by the manufacturer. Basis: Article 71, paragraph 5 says that modifications made to improve safety do not count as placing on the market only if they do not change the usage methods and performance set by the manufacturer. This change alters how the press starts, so that condition may not be met. This is a point to verify, not a finding.
+3. **Review the choice of this press against the risks from its use.** Basis: Article 71, paragraph 2, letters a and c.
+4. **Train operators on the safe use of the press.** Use practical training by a qualified person on site, and record it. Basis: Article 37, paragraph 5.
+5. **Identify the dangerous zone around the press and the workers exposed in it.** Basis: Article 69, paragraph 1, letters c and d.
+
+**Limits of this review**
+- The search did not find a specific rule for cutting presses, two-hand controls, or changes to start controls. The actions above rely on general duties.
+- The search did not find a rule on worker duties about changing machine controls, so this point is not covered.
+- This review does not say whether the press is compliant or not compliant with the law.
+- The risk score uses only the values you gave (probability 3, damage 4).
+- Refer this case to a qualified safety professional (RSPP) and the manufacturer before making any decision about the press.
