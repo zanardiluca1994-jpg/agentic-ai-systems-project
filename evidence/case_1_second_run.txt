@@ -1,0 +1,27 @@
+STEPS
+search_law: {'query': 'obblighi dei lavoratori uso delle attrezzature di lavoro'}
+search_law: {'query': 'obblighi del datore di lavoro attrezzature di lavoro'}
+search_law: {'query': 'comandi di avviamento presse dispositivi di comando bimanuali'}
+calculate_risk: {'probability': 3, 'damage': 4}
+TYPE: STOP (not enough evidence in the law search)
+
+ANSWER
+TYPE: STOP (not enough evidence in the law search)
+
+**Immediate warning:** A press that can start with one hand is a serious danger. Do not use this press. Tell your supervisor now, and ask that it be taken out of service until a safety professional has checked it. Do not try to fix the button yourself. Ask the employer or the safety professional how the original two-hand control should be restored.
+
+**Risk score:** Using the values you gave (probability 3, damage 4), the risk score is 12, which is high.
+
+**Why I am stopping:** The searches did not find a provision that deals directly with two-hand start controls on presses or with a modified control. The articles found are only general duties, so I cannot give you a full checklist with reliable citations. The general duties that do apply are:
+
+- **Article 71, paragraph 2:** When choosing work equipment, the employer must consider the risks that come from using that equipment.
+- **Article 71, paragraph 6:** The employer must take the necessary measures so that the workplace and the workers' positions during the use of equipment meet safety requirements.
+- **Article 69, paragraph 1:** This defines the worker who uses work equipment, which is relevant to the operator's duties.
+
+**Next steps:**
+1. Keep the press out of use and label it so others do not start it.
+2. Report the modification in writing to the employer.
+3. Ask a qualified safety professional (for example, the company's prevention and protection service) to review the press, the modified control, and the risk assessment.
+4. Give the safety professional the risk values (probability 3, damage 4, score 12) so they can review the assessment.
+
+This review does not decide whether the press is compliant or not compliant with the law. That decision needs the safety professional and the full risk assessment.
