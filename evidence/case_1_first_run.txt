@@ -1,0 +1,25 @@
+STEPS
+search_law: {'query': 'comandi a due mani dispositivi di comando avviamento macchina sicurezza articolo 70 81/2008'}
+search_law: {'query': 'modifica dispositivo di sicurezza macchina obblighi datore di lavoro attrezzature di lavoro'}
+calculate_risk: {'probability': 3, 'damage': 4}
+TYPE: STOP (there is not enough evidence in the law search to complete a checklist)
+
+ANSWER
+TYPE: STOP (there is not enough evidence in the law search to complete a checklist)
+
+**Warning:** A two-button control that can be started with one hand does not protect the operator's hands, which is the purpose of the two-hand start. The modified button creates a clear danger of crushing or cutting injury. Stop using this press until a safety professional has checked it. Tell your supervisor or employer (datore di lavoro) now, and do not change or restore the controls yourself.
+
+**Risk score:** Using probability 3 and damage 4, the calculated risk score is 12, which is high.
+
+**Why I stopped:** My law searches did not return any article on two-hand control devices, their start conditions, or what must be done when a control is modified. The only relevant text I found is:
+
+- **Article 20, paragraph 2, letter c:** workers must use work equipment and safety devices correctly. This applies to the operator, but it does not tell you what the employer must do about a modified control.
+
+I did not find enough evidence to say which specific duties apply here, so I cannot give you a checklist with citations.
+
+**Next steps:**
+1. Take the press out of use for this operation and report the modified button in writing.
+2. Ask a qualified safety professional (for example, the RSPP, the workplace safety officer) to inspect the press and its start controls.
+3. Ask them to confirm which articles of Legislative Decree 81/2008 apply to the machine's controls and to the modification.
+
+**Limits of this review:** This is a preliminary warning based only on the two values you gave and a limited search of the law. It is not a finding that the press is or is not compliant. The inspection and the final decision must be made by a safety professional.
